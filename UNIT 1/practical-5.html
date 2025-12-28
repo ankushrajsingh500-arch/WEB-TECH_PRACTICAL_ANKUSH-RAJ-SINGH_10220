@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>USER INFO</title>
+</head>
+
+<body>
+
+    <h1 style="text-align:center;">INFORMATION FORM</h1>
+
+    <form action="/submit" method="post">
+
+        <!-- Full Name -->
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="name" name="name"><br><br>
+
+        <!-- Gender -->
+        <label>Gender:</label><br>
+
+        <input type="radio" id="male" name="gender" value="Male">
+        <label for="male">Male</label><br>
+
+        <input type="radio" id="female" name="gender" value="Female">
+        <label for="female">Female</label><br>
+
+        <input type="radio" id="other" name="gender" value="Other">
+        <label for="other">Other</label><br><br>
+
+        <!-- Hobbies -->
+        <label>Hobbies:</label><br>
+
+        <input type="checkbox" id="coding" name="hobby1" value="Coding">
+        <label for="coding">Coding</label><br>
+
+        <input type="checkbox" id="sports" name="hobby2" value="Sports">
+        <label for="sports">Sports</label><br>
+
+        <input type="checkbox" id="gaming" name="hobby3" value="Gaming">
+        <label for="gaming">Gaming</label><br><br>
+
+        <!-- Country -->
+        <label for="country">Country:</label><br>
+        <select id="country" name="country">
+            <option value="US">United States</option>
+            <option value="UK">United Kingdom</option>
+            <option value="IN">India</option>
+            <option value="CA">Canada</option>
+        </select><br><br>
+
+        <!-- Submit Button -->
+        <input type="submit" value="Submit">
+
+    </form>
+
+</body>
+</html>

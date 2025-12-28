@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>User Defined Function & Scope</title>
+</head>
+
+<body>
+
+    <h2>JavaScript User-Defined Function with var, let, const</h2>
+
+    <input type="number" id="num1" placeholder="Enter first number">
+    <input type="number" id="num2" placeholder="Enter second number">
+    <br><br>
+
+    <button onclick="calculateSum()">Calculate</button>
+
+    <p id="output"></p>
+
+    <script>
+        function addNumbers(a, b) {
+            var result = a + b;   
+
+            if (result > 10) {
+                let msg = "Big number!"; 
+                console.log(msg);
+            }
+
+            const info = "Calculation completed";  
+            console.log(info);
+
+            return result;
+        }
+        function calculateSum() {
+            var x = parseInt(document.getElementById("num1").value);
+            let y = parseInt(document.getElementById("num2").value);
+
+            const sum = addNumbers(x, y);
+
+            document.getElementById("output").innerHTML =
+                "Result is: " + sum;
+        }
+    </script>
+
+</body>
+</html>
